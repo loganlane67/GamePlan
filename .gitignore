@@ -1,0 +1,17 @@
+# Netlify deploy artifacts
+deploy-*.zip
+.netlify/
+
+# macOS noise
+.DS_Store
+
+# Editor backup files
+*.swp
+*~
+
+# OS thumbnails
+Thumbs.db
+
+# Local backups
+GamePlan-project.zip
+gameplan-v1.skill

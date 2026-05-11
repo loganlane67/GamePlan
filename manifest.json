@@ -1,0 +1,10 @@
+{
+  "name": "GamePlan",
+  "short_name": "GamePlan",
+  "description": "Smart daily schedule for student athletes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A1F44",
+  "theme_color": "#0A1F44",
+  "icons": [{ "src": "/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
